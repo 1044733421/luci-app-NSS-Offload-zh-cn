@@ -1,4 +1,4 @@
-# NSS 硬件加速 LuCI 简体中文语言包
+# NSS 硬件加速 LuCI 简体中文语言包（自制！！！不保证兼容！）
 
 适用于小米 AX3000T 高通版（RD03v2，IPQ5018）的 ADCDS OpenWrt 定制固件中的
 **状态 → NSS Offload** 页面。该页面来自独立的 LuCI 应用 `luci-app-nss`，不是
