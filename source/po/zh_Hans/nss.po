@@ -1,0 +1,310 @@
+# Simplified Chinese translation for luci-app-nss.
+#
+# This catalog is distributed under GPL-2.0-only, the license of
+# luci-app-nss. It was translated from the pinned upstream template
+# (nss.po, luci-app-nss 26.297.66141~06157bb).
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-nss\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:163
+msgid "%s IPv4 / %s IPv6 / %s multicast"
+msgstr "%s 个 IPv4 / %s 个 IPv6 / %s 个组播"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:160
+msgid "%s pkts/s (NSS→host)"
+msgstr "%s 报文/秒（NSS→主机）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:165
+msgid "Bridge offload (bridge-mgr)"
+msgstr "网桥硬件加速（bridge-mgr）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:18
+msgid "CPU temperature"
+msgstr "CPU 温度"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:162
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:119
+msgid "ECM accelerated connections"
+msgstr "ECM 加速连接数"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:164
+msgid "ECM not loaded"
+msgstr "ECM 未加载"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:144
+msgid "Each standalone switch port reaches the firmware as its own VLAN node on the GMAC above. A bridge has one node that all its switch ports share, and a VLAN-aware bridge has one for each of its VLANs."
+msgstr "每个独立的交换机端口在上层 GMAC 上以各自的 VLAN 节点呈现给固件。网桥的所有交换机端口共享一个节点，而 VLAN 感知网桥会为每个 VLAN 各设一个节点。"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:177
+msgid "Fast lane"
+msgstr "快速通道"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:159
+msgid "Firmware"
+msgstr "固件"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:21
+msgid "Firmware armed but heartbeat silent — check the system log; a reboot returns to the host stack"
+msgstr "固件已就绪，但心跳无响应——请检查系统日志；重启后将回退到主机协议栈"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:181
+msgid "Firmware-attached ports"
+msgstr "固件已挂接的端口"
+
+#: package/nss/luci-app-nss/root/usr/share/rpcd/acl.d/luci-app-nss.json:3
+msgid "Grant access to the NSS offload status page"
+msgstr "允许访问 NSS 硬件加速状态页面"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:160
+msgid "Heartbeat"
+msgstr "心跳"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:22
+msgid "Host stack (NSS plane not armed)"
+msgstr "主机协议栈（NSS 数据面未启动）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:101
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:148
+msgid "Link"
+msgstr "链路"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:214
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:93
+#: package/nss/luci-app-nss/root/usr/share/luci/menu.d/luci-app-nss.json:3
+msgid "NSS Offload"
+msgstr "NSS 硬件加速"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:114
+msgid "NSS core %s load"
+msgstr "NSS 核心 %s 负载"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:161
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:114
+msgid "NSS core load"
+msgstr "NSS 核心负载"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:64
+msgid "NSS offload active (wifili)"
+msgstr "NSS 硬件加速已启用（wifili）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:62
+msgid "NSS offload active (wifili, 802.11s mesh offloaded)"
+msgstr "NSS 硬件加速已启用（wifili，802.11s Mesh 已启用硬件加速）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:63
+msgid "NSS offload active (wifili; 802.11s mesh configured, not offloaded)"
+msgstr "NSS 硬件加速已启用（wifili；已配置 802.11s Mesh，但未使用硬件加速）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:19
+msgid "NSS temperature"
+msgstr "NSS 温度"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:194
+msgid "No ports attached — host stack"
+msgstr "未挂接端口——使用主机协议栈"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:92
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:138
+msgid "Node"
+msgstr "节点"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:20
+msgid "Offload active"
+msgstr "硬件加速运行中"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:197
+msgid "Offloaded packets are forwarded by the firmware and never reach the host. \"via host\" / \"to host\" is the host↔firmware exception path — what was not offloaded — so low numbers there mean offload is working. Broadcast and multicast discovery, connection setup, short-lived flows and traffic addressed to the router itself always take that path: a flow is only offloaded once it is established, so a quiet port that carries little else shows a low offloaded share. Port totals are on Status → Overview."
+msgstr "经硬件加速的报文由固件转发，不会到达主机。“经主机”/“到主机”是主机↔固件之间的异常路径，即未被硬件加速的流量；因此这两个数值越低，说明加速越正常。广播和组播发现、连接建立、短时数据流以及发往路由器自身的流量始终走这条路径：只有已建立的连接才会进入硬件加速，所以本身流量很少的空闲端口，其硬件加速占比会显得较低。端口总计见「状态 → 概览」。"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:21
+msgid "Other SoC temperature"
+msgstr "其他 SoC 温度"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:166
+msgid "PPPoE manager"
+msgstr "PPPoE 管理器"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:131
+msgid "Packets through the firmware's Wi-Fi data path since boot, per radio. \"RX (REO)\" is every frame the radio received; \"RX delivered\" counts only frames for an AP or STA interface, so frames of an offloaded 802.11s mesh link show up in the first column only."
+msgstr "自启动以来，各射频经过固件 Wi-Fi 数据通路的报文数。“RX (REO)”是射频收到的所有帧；“RX 已递交”只统计递交给 AP 或 STA 接口的帧，因此经硬件加速的 802.11s Mesh 链路的帧只会出现在第一列。"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:75
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:100
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:147
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:184
+msgid "Port"
+msgstr "端口"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:116
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:127
+msgid "RX (REO)"
+msgstr "RX（REO）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:117
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:128
+msgid "RX delivered"
+msgstr "RX 已递交"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:80
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:189
+msgid "RX offloaded"
+msgstr "RX 已加速"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:103
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:150
+msgid "RX packets"
+msgstr "RX 报文数"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:81
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:190
+msgid "RX to host"
+msgstr "RX 到主机"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:114
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:125
+msgid "Radio"
+msgstr "射频"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:168
+msgid "SQM shaper"
+msgstr "SQM 整形器"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:77
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:186
+msgid "Started"
+msgstr "已启动"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:95
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:141
+msgid "Switch ports"
+msgstr "交换机端口"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:135
+msgid "Switch ports and bridges on the firmware (DSA)"
+msgstr "固件上的交换机端口和网桥（DSA）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:78
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:187
+msgid "TX offloaded"
+msgstr "TX 已加速"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:102
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:149
+msgid "TX packets"
+msgstr "TX 报文数"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:115
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:126
+msgid "TX sent"
+msgstr "TX 已发送"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:79
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:188
+msgid "TX via host"
+msgstr "TX 经主机"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:153
+msgid "The offloaded share is part of the GMAC's figures above; the totals here are each port's own switch counters, all its VLANs together."
+msgstr "硬件加速的流量份额已包含在上方 GMAC 的统计中；这里总计的是各端口自身的交换机计数器，涵盖该端口的全部 VLAN。"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:167
+msgid "Wi-Fi data path"
+msgstr "Wi-Fi 数据通路"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:122
+msgid "Wi-Fi radios on the firmware"
+msgstr "固件上的 Wi-Fi 射频"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:20
+msgid "Wi-Fi temperature"
+msgstr "Wi-Fi 温度"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:69
+msgid "ath11k not loaded"
+msgstr "ath11k 未加载"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:115
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:129
+msgid "avg"
+msgstr "平均"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:101
+msgid "down"
+msgstr "未连接"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:177
+msgid "egress %s pkts / ingress %s pkts — %s marking rules"
+msgstr "出方向 %s 个报文 / 入方向 %s 个报文 — %s 条标记规则"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:68
+msgid "host mode"
+msgstr "主机模式"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:66
+msgid "host mode (mesh configured; firmware supports mesh offload)"
+msgstr "主机模式（已配置 Mesh；固件支持 Mesh 硬件加速）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:67
+msgid "host mode (mesh configured; this NSS firmware has no mesh offload)"
+msgstr "主机模式（已配置 Mesh；此 NSS 固件不支持 Mesh 硬件加速）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:41
+msgid "loaded"
+msgstr "已加载"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:115
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:129
+msgid "max"
+msgstr "最大"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:115
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/status/include/16_nss_offload.js:129
+msgid "min"
+msgstr "最小"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:77
+msgid "no"
+msgstr "否"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:175
+msgid "no NSS shaper"
+msgstr "无 NSS 整形器"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:175
+msgid "no NSS shaper on %s"
+msgstr "%s 上没有 NSS 整形器"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:41
+msgid "not loaded"
+msgstr "未加载"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:171
+msgid "nsstbl on %s"
+msgstr "nsstbl 已应用于 %s"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:170
+msgid "nsstbl on %s (a lane on the switch conduit %s)"
+msgstr "nsstbl 已应用于 %s（交换机通道 %s 上的一条子通道）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:174
+msgid "off (no queue enabled in /etc/config/sqm)"
+msgstr "关闭（/etc/config/sqm 中未启用队列）"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:101
+msgid "up"
+msgstr "已连接"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:172
+msgid "upload IGS: %s"
+msgstr "上传 IGS：%s"
+
+#: package/nss/luci-app-nss/htdocs/luci-static/resources/view/nss/status.js:77
+msgid "yes"
+msgstr "是"

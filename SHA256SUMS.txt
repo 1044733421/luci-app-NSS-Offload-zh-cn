@@ -1,0 +1,3 @@
+b0ab290aac5f19409f90ee35476d71aee47f65dcfb713cbfccedbcf4dfb675ba  luci-i18n-nss-zh-cn-1.0.0-r1.apk
+85d78b1201187eca7333b9f6efebb2e5736f864106fc62692f7cef39a9a77753  nss.zh-cn.lmo
+2f388b675ad6a7e5f03546ab694a15fa4d30c3f261783bfe5b50d732f2fa39ca  source/po/zh_Hans/nss.po
